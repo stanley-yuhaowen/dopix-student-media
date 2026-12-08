@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:04:23+08:00",
+  "updatedAt": "2026-12-09T01:33:22+08:00",
   "students": {
     "xiaoyaozi": [
       {
@@ -153,6 +153,16 @@
         "likes": 69,
         "platform": "小红书",
         "orientation": "portrait"
+      },
+      {
+        "id": "meizhizi_08",
+        "title": "20s直出！10大热门提示词 | 附提示词",
+        "video": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_08.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_08.jpg",
+        "seconds": 27,
+        "likes": 201,
+        "platform": "小红书",
+        "orientation": "portrait"
       }
     ],
     "xiaoyu": [
@@ -297,6 +307,26 @@
         "likes": 124,
         "platform": "小红书",
         "orientation": "landscape"
+      },
+      {
+        "id": "zhizhi_07",
+        "title": "陈昊宇：INFP，专打逆风局\n\n从2014年出道到2025年高光绽放，陈昊宇用十年完成绝地反击。她是清冷倔强的“木系美人”，也是INFP破茧成蝶的写照。\n#陈昊宇 #陈昊宇amy #浪姐 #infp #乘风破浪的姐姐",
+        "video": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_07.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_07.jpg",
+        "seconds": 99,
+        "likes": 4130,
+        "platform": "抖音",
+        "orientation": "portrait"
+      },
+      {
+        "id": "zhizhi_08",
+        "title": "“白月光”OCHIRLY欧时力携手奚梦瑶回来了❗️\n#奚梦瑶 #奚梦瑶同款 #奚梦瑶穿搭 #欧时力 #欧时力ochirly",
+        "video": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_08.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_08.jpg",
+        "seconds": 132,
+        "likes": 2383,
+        "platform": "抖音",
+        "orientation": "portrait"
       }
     ],
     "qiqi": [
@@ -368,6 +398,16 @@
         "seconds": 10,
         "likes": 17,
         "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "qiqi_08",
+        "title": "开伞变装提示词分享#AI提示词 #AI女装 #AI视频",
+        "video": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_08.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_08.jpg",
+        "seconds": 11,
+        "likes": 4246,
+        "platform": "抖音",
         "orientation": "portrait"
       }
     ],
