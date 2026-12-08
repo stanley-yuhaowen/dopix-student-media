@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:03:33+08:00",
+  "updatedAt": "2026-12-09T01:04:23+08:00",
   "students": {
     "xiaoyaozi": [
       {
@@ -19,6 +19,66 @@
         "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_02.jpg",
         "seconds": 26,
         "likes": 313,
+        "platform": "抖音",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyaozi_03",
+        "title": "让别人30秒记住你，vibecoing邪 #ai #玩转ai #gpt #deepseek #真实生活分享计划",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_03.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_03.jpg",
+        "seconds": 125,
+        "likes": 224,
+        "platform": "抖音",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyaozi_04",
+        "title": "豆包选股，我拆了它的5层逻辑 #真实生活分享计划 #豆包 #deepseek #ai #股票知识",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_04.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_04.jpg",
+        "seconds": 37,
+        "likes": 218,
+        "platform": "抖音",
+        "orientation": "landscape"
+      },
+      {
+        "id": "xiaoyaozi_05",
+        "title": "惊艳！分享6个神仙大片儿提示词 #我的ai开窍了 #高级肖像大片 #Ai #codex #提示词",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_05.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_05.jpg",
+        "seconds": 30,
+        "likes": 199,
+        "platform": "抖音",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyaozi_06",
+        "title": "好用到惊艳的提示词送给你 #真实生活分享计划 #我的ai开窍了 #deepseek  #今天又让Ai干了啥 #codex",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_06.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_06.jpg",
+        "seconds": 25,
+        "likes": 192,
+        "platform": "抖音",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyaozi_07",
+        "title": "AI换新窗口怕它全忘？先复制这句话 我最烦的不是 AI 做错，  \n是刚把它教顺，换个窗口又像第一次见我。\n\n语气要重讲，规则要重讲，做到哪儿也要重讲。\n\n后来我不再让新窗口自己猜。  \n我会先让旧窗口整理一份「项目交接文档」：\n\n最终目标、长期偏好、硬性规则、已完成内容、当前进度、下一步任务，一次写清。\n\n复制到新窗口后，再补一句：\n\n“先复述你对项目的理解，有不确定的地方先问我，确认后再继续。”\n\n这不是让 AI 永久记住你，  \n但能省掉很多重复解释。\n\n完整交接话术放在视频里了。  \n以后换窗口，先交接，再开工。\n\n#AI工具  #真实生活分享计划 #普通人在ai时代 #ai",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_07.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_07.jpg",
+        "seconds": 52,
+        "likes": 123,
+        "platform": "抖音",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyaozi_08",
+        "title": "收藏100篇干货，不如蒸馏一次高手的思维 你最浪费时间的学习方式，可能就是收藏。\n\n收藏100篇爆款拆解，下一条视频还是不会拍；看完一本写作书，打开文档还是不知道第一句写什么。\n\n你以为自己缺知识，其实真正缺的是：\n\n把知识变成动作。\n\n因为你保存的是高手的答案，不是他产生答案的过程。\n\n真正有用的做法，是把一本书、一个高手，甚至自己刚做完的一件事，蒸馏成AI可以反复照着执行的Skill。\n\n只记住4步：\n\n①它解决什么问题；\n②具体按什么流程做；\n③最后必须交付什么；\n④什么情况下不能照搬。\n\n直接抄这句：\n\n“请从这份材料中提取可复用的方法，整理为适用问题、执行步骤、输出标准和失效边界，并封装成Skill。”\n\n工具书提步骤，非工具书提思维；高手提决策模式和踩坑经验；最值钱的，是复盘自己做过的真事，把步骤、判断、返工和结果留下来。\n\n下一次任务再来，AI不用重新问你一遍，直接按你的方法开工。\n\n这才是真正的爽点：\n\n收藏夹不再是仓库，而是你的能力生产线；同样的坑，不再花两次钱。#skill #ai #如何用好ai #我在抖音学ai #普通人的ai学习指南",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_08.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyaozi/xiaoyaozi_08.jpg",
+        "seconds": 394,
+        "likes": 89,
         "platform": "抖音",
         "orientation": "portrait"
       }
@@ -43,6 +103,56 @@
         "likes": 2558,
         "platform": "小红书",
         "orientation": "portrait"
+      },
+      {
+        "id": "meizhizi_03",
+        "title": "当Crush用AI做了个约会软件…",
+        "video": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_03.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_03.jpg",
+        "seconds": 29,
+        "likes": 1113,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "meizhizi_04",
+        "title": "GPT教程｜5种问法，让回答少套话、多角度",
+        "video": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_04.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_04.jpg",
+        "seconds": 42,
+        "likes": 669,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "meizhizi_05",
+        "title": "一键编辑 | GPT终于能改图了！",
+        "video": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_05.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_05.jpg",
+        "seconds": 34,
+        "likes": 535,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "meizhizi_06",
+        "title": "不会特效，也能把自己放进MV✨",
+        "video": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_06.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_06.jpg",
+        "seconds": 19,
+        "likes": 472,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "meizhizi_07",
+        "title": "📸给照片加电影感的24组提示词",
+        "video": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_07.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/meizhizi/meizhizi_07.jpg",
+        "seconds": 24,
+        "likes": 69,
+        "platform": "小红书",
+        "orientation": "portrait"
       }
     ],
     "xiaoyu": [
@@ -63,6 +173,66 @@
         "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_02.jpg",
         "seconds": 38,
         "likes": 31,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyu_03",
+        "title": "不用实拍！让海报在大楼上动起来",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_03.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_03.jpg",
+        "seconds": 39,
+        "likes": 30,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyu_04",
+        "title": "30秒，学会用AI做爆款创意短视频",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_04.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_04.jpg",
+        "seconds": 46,
+        "likes": 17,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyu_05",
+        "title": "用AI做品牌设计，1小时全案搞定！",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_05.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_05.jpg",
+        "seconds": 63,
+        "likes": 15,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyu_06",
+        "title": "做自媒体效率拉满！6个AI神器",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_06.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_06.jpg",
+        "seconds": 51,
+        "likes": 15,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyu_07",
+        "title": "太省事了！做图就用这套提示词",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_07.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_07.jpg",
+        "seconds": 19,
+        "likes": 4,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "xiaoyu_08",
+        "title": "电商出图必须会，AI精准控图技巧",
+        "video": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_08.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/xiaoyu/xiaoyu_08.jpg",
+        "seconds": 19,
+        "likes": 2,
         "platform": "小红书",
         "orientation": "portrait"
       }
@@ -87,6 +257,46 @@
         "likes": 2180,
         "platform": "小红书",
         "orientation": "portrait"
+      },
+      {
+        "id": "zhizhi_03",
+        "title": "反而呢，让景甜的美貌迎来了最好的宣发期",
+        "video": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_03.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_03.jpg",
+        "seconds": 79,
+        "likes": 1715,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "zhizhi_04",
+        "title": "全网黑到智性恋天花板，她凭什么逆风翻盘❓",
+        "video": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_04.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_04.jpg",
+        "seconds": 142,
+        "likes": 858,
+        "platform": "小红书",
+        "orientation": "landscape"
+      },
+      {
+        "id": "zhizhi_05",
+        "title": "谁看了王楚然不想说句天资是很残忍的东西❗️",
+        "video": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_05.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_05.jpg",
+        "seconds": 28,
+        "likes": 254,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "zhizhi_06",
+        "title": "MITHWORLD｜这一次，我真的受够流水线印花了",
+        "video": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_06.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/zhizhi/zhizhi_06.jpg",
+        "seconds": 115,
+        "likes": 124,
+        "platform": "小红书",
+        "orientation": "landscape"
       }
     ],
     "qiqi": [
@@ -109,6 +319,56 @@
         "likes": 193,
         "platform": "小红书",
         "orientation": "landscape"
+      },
+      {
+        "id": "qiqi_03",
+        "title": "弟弟最后都会变成姐姐最忠诚的“仆人”吧",
+        "video": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_03.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_03.jpg",
+        "seconds": 184,
+        "likes": 20676,
+        "platform": "小红书",
+        "orientation": "landscape"
+      },
+      {
+        "id": "qiqi_04",
+        "title": "一碗面放凉了都舍不得吃只是为了…",
+        "video": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_04.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_04.jpg",
+        "seconds": 113,
+        "likes": 43,
+        "platform": "小红书",
+        "orientation": "landscape"
+      },
+      {
+        "id": "qiqi_05",
+        "title": "☔️雨天车站真的很好拍～",
+        "video": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_05.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_05.jpg",
+        "seconds": 12,
+        "likes": 40,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "qiqi_06",
+        "title": "爱人的离世是一生的潮湿",
+        "video": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_06.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_06.jpg",
+        "seconds": 179,
+        "likes": 19,
+        "platform": "小红书",
+        "orientation": "landscape"
+      },
+      {
+        "id": "qiqi_07",
+        "title": "不演了！Ai打卡超威喝水名场面教程来啦！",
+        "video": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_07.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/qiqi/qiqi_07.jpg",
+        "seconds": 10,
+        "likes": 17,
+        "platform": "小红书",
+        "orientation": "portrait"
       }
     ],
     "dadao": [
@@ -129,6 +389,66 @@
         "poster": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_02.jpg",
         "seconds": 45,
         "likes": 12,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "dadao_03",
+        "title": "手残党福音｜一张线稿做出表情包＋周边全套",
+        "video": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_03.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_03.jpg",
+        "seconds": 41,
+        "likes": 6,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "dadao_04",
+        "title": "AI做的网页太土？这6个网站直接救场",
+        "video": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_04.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_04.jpg",
+        "seconds": 110,
+        "likes": 6,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "dadao_05",
+        "title": "在照片上画条线，AI 就沿着它飞！",
+        "video": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_05.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_05.jpg",
+        "seconds": 33,
+        "likes": 5,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "dadao_06",
+        "title": "做自媒体太累？这6个Skill救我命",
+        "video": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_06.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_06.jpg",
+        "seconds": 74,
+        "likes": 4,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "dadao_07",
+        "title": "5 个 AI 黑话，一个团队讲明白！小白秒懂",
+        "video": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_07.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_07.jpg",
+        "seconds": 37,
+        "likes": 3,
+        "platform": "小红书",
+        "orientation": "portrait"
+      },
+      {
+        "id": "dadao_08",
+        "title": "一车包装盒，炸出产品广告大片💥",
+        "video": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_08.mp4",
+        "poster": "https://uiskys.github.io/lume-media/student-videos/dadao/dadao_08.jpg",
+        "seconds": 47,
+        "likes": 2,
         "platform": "小红书",
         "orientation": "portrait"
       }
